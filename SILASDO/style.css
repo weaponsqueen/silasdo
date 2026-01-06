@@ -1,0 +1,274 @@
+/* GENERAL LAYOUT */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #050308;
+  color: #fff;
+  min-height: 100vh;
+}
+
+.page {
+  display: none;
+  min-height: 100vh;
+  padding: 40px 20px;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.page.active {
+  display: flex;
+}
+
+.page-heading {
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+  color: #ffc1f5;
+  text-align: center;
+}
+
+.page-sub {
+  color: #b69cd6;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* HERO / FIRST PAGE */
+.hero-content {
+  text-align: center;
+}
+
+.logo {
+  width: 180px;
+  margin-bottom: 20px;
+}
+
+.silasdo-title {
+  font-size: 7rem;
+  font-weight: 900;
+  letter-spacing: 16px;
+  color: #ffbdf2;
+  text-shadow:
+    0 0 20px #ff8fe0,
+    0 0 40px #c769ff,
+    0 0 80px #b46bff;
+  margin: 0 0 10px;
+}
+
+.subtitle {
+  margin: 0 0 30px;
+  font-size: 1.4rem;
+  letter-spacing: 6px;
+  text-transform: uppercase;
+  color: #e6c5ff;
+}
+
+.cta-button,
+.confirm-button {
+  padding: 16px 38px;
+  border-radius: 999px;
+  border: none;
+  background: linear-gradient(90deg, #ff8fb1, #c769ff);
+  color: #050308;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 0 25px rgba(255,143,177,0.9);
+}
+
+/* CALENDAR */
+#page-2 {
+  padding-top: 80px;
+}
+
+.calendar {
+  margin-top: 20px;
+  width: 100%;
+  max-width: 600px;
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 10px;
+}
+
+.day {
+  padding: 14px 0;
+  text-align: center;
+  background: #1a0f2b;
+  border-radius: 12px;
+  border: 1px solid #3a1f5c;
+  color: #777;
+  font-size: 0.9rem;
+}
+
+.day.allowed {
+  color: #fff;
+  cursor: pointer;
+  position: relative;
+}
+
+.day.allowed::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 12px;
+  border: 2px solid #b46bff;
+  box-shadow: 0 0 12px #b46bff, 0 0 20px #b46bff;
+  pointer-events: none;
+}
+
+.day.selected {
+  background: #b46bff;
+  color: #050308;
+  font-weight: bold;
+}
+
+/* TIME CARDS */
+#page-3 {
+  padding-top: 80px;
+}
+
+.time-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 12px 0;
+  padding: 14px 20px;
+  width: 100%;
+  max-width: 380px;
+  background: #1a0f2b;
+  border-radius: 12px;
+  border: 1px solid #3a1f5c;
+}
+
+.time-card span {
+  color: #ff9fc2;
+  font-weight: 600;
+}
+
+/* SERVICES / DESIGN */
+#page-4 {
+  padding-top: 60px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.section-title {
+  margin: 20px 0 10px;
+  color: #ffc1f5;
+}
+
+.service-options,
+.design-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+.service-btn,
+.design-btn {
+  padding: 10px 16px;
+  border-radius: 999px;
+  border: 1px solid #4a2b63;
+  background: #1b0e2b;
+  color: #fff;
+  cursor: pointer;
+  min-width: 120px;
+  font-size: 0.9rem;
+}
+
+.service-btn .service-desc {
+  display: block;
+  font-size: 0.75rem;
+  color: #c49adf;
+}
+
+.service-btn .paw {
+  margin-left: 4px;
+}
+
+.service-btn.active,
+.design-btn.active {
+  background: linear-gradient(90deg, #ff8fb1, #c769ff);
+  color: #050308;
+  border-color: transparent;
+}
+
+.summary {
+  margin-top: 20px;
+  padding: 14px 16px;
+  background: #0b0614;
+  border-radius: 10px;
+  border: 1px solid #332045;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.summary h4 {
+  margin: 0 0 8px;
+}
+
+/* CONFIRM BUTTON */
+.confirm-button {
+  margin-top: 20px;
+}
+
+/* THANK YOU PAGE */
+#page-5 {
+  text-align: center;
+}
+
+.thankyou-box {
+  max-width: 500px;
+}
+
+.thankyou-box h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.thankyou-box p {
+  color: #c9acd8;
+}
+
+/* RESPONSIVE */
+@media (max-width: 700px) {
+  .silasdo-title {
+    font-size: 4rem;
+    letter-spacing: 8px;
+  }
+
+  .calendar {
+    gap: 6px;
+  }
+
+  .day {
+    padding: 10px 0;
+    font-size: 0.75rem;
+  }
+}
+.back-btn {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  padding: 8px 16px;
+  font-size: 1rem;
+  border-radius: 999px;
+  border: 1px solid #c769ff;
+  background: #1a0f2b;
+  color: #ffbdf2;
+  cursor: pointer;
+  box-shadow: 0 0 12px #b46bff;
+  transition: 0.2s;
+}
+
+.back-btn:hover {
+  background: #3d205c;
+  box-shadow: 0 0 18px #c769ff;
+}

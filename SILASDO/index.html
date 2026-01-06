@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>SILASDO Nails Booking</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/jpg" href="img/silasdo-logo.jpg">
+
+  <!-- EMAILJS -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script>
+    emailjs.init("iKMcCMuloLfxhKlNS");
+  </script>
+</head>
+
+<body>
+
+  <!-- PAGE 1 -->
+  <section id="page-1" class="page active">
+    <div class="hero-content">
+      <img src="img/silasdo-logo.jpg" alt="SILASDO" class="logo" />
+      <h1 class="silasdo-title">SILASDO</h1>
+      <h2 class="subtitle">NAILS</h2>
+      <button id="start-booking" class="cta-button">Book Your Time</button>
+    </div>
+  </section>
+
+  <!-- PAGE 2 -->
+  <section id="page-2" class="page">
+    <button class="back-btn" data-back="1">← Back</button>
+    <h2 class="page-heading">Book Your Time</h2>
+    <p class="page-sub">Select an available day (Tue / Wed / Thu)</p>
+    <div id="calendar" class="calendar"></div>
+  </section>
+
+  <!-- PAGE 3 -->
+  <section id="page-3" class="page">
+    <button class="back-btn" data-back="2">← Back</button>
+    <h2 class="page-heading">Select a Time</h2>
+    <p class="page-sub" id="date-label"></p>
+
+    <div class="time-card">
+      <span>12:30</span>
+      <input type="radio" name="slot" id="slot-1230">
+    </div>
+
+    <div class="time-card">
+      <span>4:00</span>
+      <input type="radio" name="slot" id="slot-400">
+    </div>
+  </section>
+
+  <!-- PAGE 4 -->
+  <section id="page-4" class="page">
+    <button class="back-btn" data-back="3">← Back</button>
+    <h2 class="page-heading">Choose Your Set</h2>
+
+    <h3 class="section-title">Service</h3>
+    <div class="service-options">
+      <button class="service-btn" data-service="Regular">
+        Regular <span class="service-desc">(holds up to 2 weeks)</span>
+        <span class="paw"></span>
+      </button>
+      <button class="service-btn" data-service="Strengthening">
+        Strengthening <span class="service-desc">(holds up to 4 weeks)</span>
+        <span class="paw"></span>
+      </button>
+      <button class="service-btn" data-service="Extension">
+        Extension <span class="paw"></span>
+      </button>
+    </div>
+
+    <h3 class="section-title">Finish</h3>
+    <div class="design-options">
+      <button class="design-btn" data-design="Design">Design</button>
+      <button class="design-btn" data-design="Monochromic">Monochromic</button>
+      <button class="design-btn" data-design="Nude">Nude</button>
+    </div>
+
+    <div class="summary">
+      <h4>Your selection</h4>
+      <p id="summary-text">No selection yet.</p>
+    </div>
+
+    <div class="client-info">
+      <label>Your Name</label>
+      <input id="client-name" type="text" placeholder="Enter your name" />
+
+      <label>Contact (Instagram or Email)</label>
+      <input id="client-contact" type="text" placeholder="@username or email" />
+    </div>
+
+    <button id="confirm-booking" class="confirm-button">Confirm Booking</button>
+  </section>
+
+  <!-- PAGE 5 -->
+  <section id="page-5" class="page">
+    <button class="back-btn" data-back="1">← Back</button>
+    <div class="thankyou-box">
+      <h1>Thank you!</h1>
+      <p>Your booking request was received. I’ll confirm your appointment soon.</p>
+    </div>
+  </section>
+
+  <!-- SCRIPT -->
+  <script src="script.js"></script>
+
+</body>
+</html>
